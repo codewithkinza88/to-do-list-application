@@ -296,6 +296,11 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 ## 👤 Author
 
+**Kinza Kareem**
+
+- 🐙 GitHub: [@codewithkinza88](https://github.com/codewithkinza88)
+
+
 **TaskFlow CLI** was developed as a professional portfolio project demonstrating:
 - Clean Python architecture
 - Professional CLI design
@@ -317,6 +322,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 **⭐ Star this repository if you found it useful!**
 
-Made with ❤️ and Python
+Built with dedication and precision
 
 </div>
