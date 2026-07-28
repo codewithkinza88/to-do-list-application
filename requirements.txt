@@ -1,0 +1,12 @@
+# Dependencies for TaskFlow CLI
+# All packages listed are part of Python's standard library (3.10+),
+# so no third-party installations are required to run the application.
+#
+# If you wish to generate a test coverage report, install the optional
+# development dependency below:
+#
+# pytest==8.3.5
+# pytest-cov==5.0.0
+#
+# Install with:
+#   pip install pytest pytest-cov

@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "title": "Studying python",
+    "description": "It is my 1st day of learning python and i wana countinue it till end",
+    "priority": "High",
+    "category": "Study",
+    "status": "Pending",
+    "created": "2026-07-28",
+    "due": "2026-08-01",
+    "completed": null
+  }
+]
