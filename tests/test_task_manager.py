@@ -229,6 +229,13 @@ class TestTaskManagerFilter(unittest.TestCase):
         """'all' returns every task."""
         self.assertEqual(len(self.manager.filter_tasks("all")), 3)
 
+    def test_filter_all_returns_copy(self):
+        """Modifying the list returned by filter_tasks('all') does not modify the internal tasks list."""
+        all_tasks = self.manager.filter_tasks("all")
+        initial_len = len(self.manager.tasks)
+        all_tasks.pop()
+        self.assertEqual(len(self.manager.tasks), initial_len)
+
     def test_filter_pending(self):
         """'pending' returns only pending tasks."""
         pending = self.manager.filter_tasks("pending")

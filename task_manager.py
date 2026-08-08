@@ -213,7 +213,7 @@ class TaskManager:
         """
         key = filter_key.strip().lower()
         mapping: Dict[str, List[Task]] = {
-            "all": self.tasks,
+            "all": list(self.tasks),
             "pending": [t for t in self.tasks if t.status == Status.PENDING],
             "completed": [t for t in self.tasks if t.status == Status.COMPLETED],
             "high": [t for t in self.tasks if t.priority == Priority.HIGH],
