@@ -299,6 +299,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 **Kinza Kareem**
 
 - 🐙 GitHub: [@codewithkinza88](https://github.com/codewithkinza88)
+- 🔗Linkedin: [Kinza Kareem](https://www.linkedin.com/in/kinzakareem/)
 
 
 **TaskFlow CLI** was developed as a professional portfolio project demonstrating:
